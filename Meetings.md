@@ -111,3 +111,22 @@ The fourth week was covered from August 21th to August 25th, we meet on wednesda
 * I will start working on the home page of our project.
 > Cristian Camilo Zapata
 * I will continue working on the connection with the OpenAI API.
+
+# Weekly 6
+## Period of time
+The fourth week was covered from August 28th to september 1st, we meet on wednesday, August 30th.
+## What Did You Do Last Week?
+> Juan Alberto Rodríguez
+* I finished structuring the home page of the project, still provisionally and without functionality.
+> Cristian Camilo Zapata
+* I finished implementing the connection with the OpenAI API.
+## Did You Have Any Problems?
+> Juan Alberto Rodríguez
+* I had no problems this week.
+> Cristian Camilo Zapata
+* I had problems with the number of queries I could make to the API.
+## What Are You Going To Do Next Week?
+> Juan Alberto Rodríguez
+* I will investigate how I can save a history of the conversations between the user and the API.
+> Cristian Camilo Zapata
+* I will implement the functionality of the Home page created by my colleague, making it responsive for the user.
