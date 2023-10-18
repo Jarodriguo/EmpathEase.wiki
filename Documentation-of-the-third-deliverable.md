@@ -7,7 +7,7 @@
 ## 1.3 Data Model
 ![Imagen de WhatsApp 2023-10-17 a las 17 26 32_56fc508d](https://github.com/Jarodriguo/EmpathEase/assets/104769288/127709f9-331d-40c6-b30b-3562520398ff)
 # 2. Corporate Image
-## Image
+## Image:
 ![Imagen de WhatsApp 2023-10-15 a las 16 17 04_1d7d4f7f](https://github.com/Jarodriguo/EmpathEase/assets/104769288/b287b7bf-7c63-417e-bbca-cd62bbc0d830)
 Logo Description:
 
