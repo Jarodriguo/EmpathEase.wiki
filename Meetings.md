@@ -15,6 +15,10 @@ Here we will be reporting the progress of the weekly meetings showing the most r
 * ### Weekly 10
 * ### Weekly 11
 * ### Weekly 12
+* ### Weekly 13
+* ### Weekly 14
+* ### Weekly 15
+* ### Weekly 16
 
 # Weekly 1
 ## Period of time
@@ -243,3 +247,79 @@ The fourth week was covered from October 9th to October 13th, we meet on wednesd
 * We will implement the new AI using an API to generate the proper answers.
 > Cristian Camilo Zapata
 * I will find a way for changing the language to the user's preference.
+
+# Weekly 13
+## Period of time
+The first week was covered from October 16th to October 20th, we meet on wednesday, October 18th.
+## What Did You Do Last Week?
+> Juan Alberto Rodríguez
+* I was trying to implement the language functionality, after hours of research, I found important information.
+> Cristian Camilo Zapata
+* I was doing a general review of the code to see what could be optimized, changed for the better, or what we could add to it.
+## Did You Have Any Problems?
+> Juan Alberto Rodríguez
+* I couldn't implement the functionality at all, because there were some mistakes that prevented me from continuing to work on.
+> Cristian Camilo Zapata
+* I was able to structurally improve the code, besides giving me a better understanding of how it works, I started to think about how to change the design of the web page.
+## What Are You Going To Do Next Week?
+> Juan Alberto Rodríguez
+* I will start looking at design alternatives to improve not only the aesthetics of the site, also the user experience when using it.
+> Cristian Camilo Zapata
+* I will help my partner to find an optimal design, and afterwards, we will both start implementing changes so that it will be reflected in the code.
+
+# Weekly 14
+## Period of time
+The first week was covered from October 23th to October 27th, we meet on wednesday, October 25th.
+## What Did You Do Last Week?
+> Juan Alberto Rodríguez
+* I was looking for possible designs for the site, I was able to find some good alternatives, talking with my partner to decide which one was the best.
+> Cristian Camilo Zapata
+* After deciding what we wanted to change and how we were going to do it, we started to implement these ideas into our code.
+## Did You Have Any Problems?
+> Juan Alberto Rodríguez
+* I didn't have any problems at all, because I was just arguing with my partner about which design looked best in the context of our app.
+> Cristian Camilo Zapata
+* I only had an error in the HTML, but after a brief consultation I was able to fix it, other than that I had no problems.
+## What Are You Going To Do Next Week?
+> Juan Alberto Rodríguez
+* I will help my partner so that we can finish implementing the design issue and thus, adjust details and have that part finished.
+> Cristian Camilo Zapata
+* With my partner, the idea would be to finish the design part and start reviewing what we have pending with respect to sprint 4.
+
+# Weekly 15
+## Period of time
+The first week was covered from October 30th to November 3rd, we meet on wednesday, November 1st.
+## What Did You Do Last Week?
+> Juan Alberto Rodríguez
+* We finished implementing the design, succeeding and achieving the style we had planned.
+> Cristian Camilo Zapata
+* With my partner, I was talking about how we could advance the fourth deliverable.
+## Did You Have Any Problems?
+> Juan Alberto Rodríguez
+* We did not have any problems since we consulted implementation issues previously and made sure that the design was what we wanted.
+> Cristian Camilo Zapata
+* I had no problems, all the content of the delivery was quite clear.
+## What Are You Going To Do Next Week?
+> Juan Alberto Rodríguez
+* The idea is to finish the delivery by working together, solving pertinent doubts and developing everything that is requested.
+> Cristian Camilo Zapata
+* I will help my colleague to carry out the order during delivery, in addition to asking what details we could add to the project so that it is finally deployed.
+
+# Weekly 16
+## Period of time
+The first week was covered from November 6th to November 10, we meet on wednesday, November 8th.
+## What Did You Do Last Week?
+> Juan Alberto Rodríguez
+* We start with the deliverable, and we have made progress, we are still thinking about how we will prepare what is missing, but there is progress.
+> Cristian Camilo Zapata
+* Specifically, we work on the deliverable and see possible ways to carry out each point based on what we have been learning.
+## Did You Have Any Problems?
+> Juan Alberto Rodríguez
+* So far we have had no problems, everything has gone well.
+> Cristian Camilo Zapata
+* We haven't had any problems at all.
+## What Are You Going To Do Next Week?
+> Juan Alberto Rodríguez
+* In addition to finishing the delivery, we want to display all the work we have done during the semester.
+> Cristian Camilo Zapata
+* In addition to finishing the delivery, look for volunteers to use our application and give us their opinion about it.
