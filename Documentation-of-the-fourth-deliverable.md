@@ -757,3 +757,5 @@ Provide the option to participate in group support chats where users can share e
 
 - Voice Technology Integration:
 Add the ability to interact with EmpathEase using voice commands, making the experience more accessible and convenient.
+# Video
+[Video](https://drive.google.com/file/d/1KPxBGg71Rt5_xvjmMRffQ4fPgp8GVHx1/view)
